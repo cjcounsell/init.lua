@@ -7,6 +7,12 @@ return {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
+        laravel_lsp = {
+          enabled = true,
+          cmd = { "laravel-lsp" },
+          filetypes = { "php", "blade" },
+          root_markers = { "artisan", "composer.json", ".git" },
+        },
         phpactor = {
           enabled = false,
         },

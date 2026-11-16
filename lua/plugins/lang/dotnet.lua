@@ -13,6 +13,9 @@ return {
           auto_register_dap = true,
         },
         picker = "snacks",
+        auto_bootstrap_namespace = {
+          type = "file_scoped",
+        },
       })
 
       require("easy-dotnet.netcoredbg").register_dap_variables_viewer()

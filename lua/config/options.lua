@@ -27,9 +27,11 @@ vim.opt.formatoptions = "tqnjl" -- tcqj
 
 vim.filetype.add({
     extension = {
-        tiltfile = 'starlark'
+        tiltfile = 'starlark',
+        Tiltfile = 'starlark',
     },
     filename = {
         ["Tiltfile"] = "starlark",
+        [".Tiltfile"] = "starlark",
     },
 })
